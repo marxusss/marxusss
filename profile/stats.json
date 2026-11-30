@@ -4,11 +4,16 @@
     {
       "name": "reality-restyler",
       "url": "https://github.com/marxusss/reality-restyler",
-      "updated": "2026-11-26"
+      "updated": "2026-11-30"
+    },
+    {
+      "name": "Pixether",
+      "url": "https://github.com/marxusss/Pixether",
+      "updated": "2026-11-30"
     }
   ],
-  "commits": 79,
-  "contributions": 3894,
-  "stars": 28,
-  "count": 1
+  "commits": 108,
+  "contributions": 4272,
+  "stars": 27,
+  "count": 2
 }
