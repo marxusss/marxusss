@@ -7,13 +7,18 @@
       "updated": "2026-11-30"
     },
     {
+      "name": "docextract",
+      "url": "https://github.com/marxusss/docextract",
+      "updated": "2026-12-02"
+    },
+    {
       "name": "Pixether",
       "url": "https://github.com/marxusss/Pixether",
-      "updated": "2026-11-30"
+      "updated": "2026-12-01"
     }
   ],
-  "commits": 108,
-  "contributions": 4272,
+  "commits": 111,
+  "contributions": 4946,
   "stars": 27,
-  "count": 2
+  "count": 3
 }
